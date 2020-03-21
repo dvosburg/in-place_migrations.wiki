@@ -8,10 +8,11 @@
 . Edit the profile in a tool where you can use cut-and-paste for the add-on channels in your profile.  Use variables for the profiles where it makes the most sense
 
 Sample Variables:
- registration_key=1-15sp1-demo-test
- org=1
- channel_prefix=15sp1-demo-test
- distro_label=15sp1-demo-test
+
+   registration_key=1-15sp1-demo-test
+   org=1
+   channel_prefix=15sp1-demo-test
+   distro_label=15sp1-demo-test
 
      <listentry>
          <ask_on_error config:type="boolean">true</ask_on_error>
