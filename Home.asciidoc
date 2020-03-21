@@ -14,6 +14,8 @@ Sample Variables:
    channel_prefix=15sp1-demo-test
    distro_label=15sp1-demo-test
 
+Sample use in the profile:
+
      <listentry>
          <ask_on_error config:type="boolean">true</ask_on_error>
          <media_url>http://$redhat_management_server/ks/dist/child/$channel_prefix-sle-module-web-scripting15-sp1-pool-x86_64/$distro_label</media_url>
