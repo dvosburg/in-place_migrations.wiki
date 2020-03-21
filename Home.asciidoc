@@ -5,7 +5,7 @@
 . Create CLM project for your distribution, carefully choosing a short-but-descriptive prefix in the name, including ALL source channel modules
 . Create an Activation Key that includes the filtered project channels
 . Create a bootstrap script - although the profile will not need it, since it is managed in the AutoYaST
-. Edit the profile in a tool where you can use cut-and-paste for the #add-on# channels in your profile.  Here is an example channel:
+. Edit the profile in a tool where you can use cut-and-paste for the `#add-on#` channels in your profile.  Here is an example channel:
 
 
      <listentry>
