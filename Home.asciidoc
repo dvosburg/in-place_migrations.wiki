@@ -6,7 +6,7 @@
 . Create an Activation Key that includes the filtered project channels
 . Create a bootstrap script - although the profile will not need it, since it is managed in the AutoYaST
 . Edit the profile in a tool where you can use cut-and-paste for the channels in your profile.  Use variables for the profiles where possible. 
-. Create an Autoinstallation Distribution in SUSE Manager for each flavor of your prefixed channels.  In the distribution, reference the specific base channel you will be using.
+. Create an Autoinstallation Distribution in SUSE Manager for each flavor of your prefixed channels.  In the distribution, reference the specific base channel you will be using.  Label the distribution something that references your prefix.
 
 Sample Variables:
 
