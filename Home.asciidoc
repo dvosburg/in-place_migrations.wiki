@@ -10,8 +10,8 @@
 
      <listentry>
          <ask_on_error config:type="boolean">true</ask_on_error>
-         <media_url>http://$redhat_management_server/ks/dist/child/#15sp1-demo-test#-sle-module-web-scripting15-sp1-pool-x86_64/$distro_label</media_url>
-         <name>_15sp1-demo-test_ SLE-Module-Web-Scripting15-SP1 Pool for x86_64 </name>
+         <media_url>http://$redhat_management_server/ks/dist/child/$channel_prefix-sle-module-web-scripting15-sp1-pool-x86_64/$distro_label</media_url>
+         <name>$channel_prefix SLE-Module-Web-Scripting15-SP1 Pool for x86_64 </name>
          <product>Web Scripting Module 15 SP1 x86_64 Pool</product>
     </listentry>`
  
