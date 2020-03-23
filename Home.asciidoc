@@ -29,13 +29,12 @@ Sample use in the profile:
 View all the profiles with this:
 
 
-   registration_key=1-15sp1-demo-test
-   org=1
-   channel_prefix=15sp1-demo-test
-   distro_label=15sp1-demo-test
-
    cobbler profile list
      15sp1-demo-test:1:Demosite
+
+
 Then build the ISO file with this command:
+
+
    cobbler buildiso --iso=/tmp/15sp1-demo-test.iso --profiles=15sp1-demo-test:1:Demosite
 
