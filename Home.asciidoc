@@ -25,7 +25,7 @@ Sample use in the profile:
     </listentry>`
  
 . Assign your Autoinstallation Profile in System Details>Provisioning for one system, or in the Provisioning tab in SSM for as many systems as you need.  If your system is able to use PXE, it will be completely automated from here.
-. If your system is not able to use PXE, you can create an ISO to install with cobbler commands on the SUSE Manager server
+. If your system is not able to use PXE, you can create an ISO to install with cobbler commands using the SUSE Manager server CLI.  Copy the ISO file output to the machine you wish to migrate and boot from it.
 View all the profiles with this:
 
 
