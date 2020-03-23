@@ -1,4 +1,4 @@
-# In-Place Migrations
+# In-Place Migrations for Salt Minions
 
 ## Procedures
 
