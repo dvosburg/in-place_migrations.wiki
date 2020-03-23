@@ -5,8 +5,8 @@
 . Create a SUSE Manager Content Lifecycle Management project for your distribution, carefully choosing a short-but-descriptive prefix in the name, including ALL source channel modules
 . Create an Activation Key that includes the filtered project channels
 . Create a bootstrap script - although the profile will not need it, since it is managed in the AutoYaST
-. Create an Autoinstallation Distribution in SUSE Manager for each flavor of your prefixed channels.  In the distribution, reference the specific base channel you will be using.  Label the distribution something that references your prefix.  Set the Installer Generation to match your specific version of SLES.
-. Edit the profile in a tool where you can use cut-and-paste for the channels in your profile.  Use variables for the profiles where possible. 
+. Create an Autoinstallation Distribution in SUSE Manager for each flavor of your prefixed channels.  You will create more Distributions than Profiles, though you can re-use the same Tree Path for the boot media.  In the Distribution, reference the specific Base Channel to match the base to which you might migrate - i.e, the base channel of your CLM project Environment Lifecycle.  Label the Distribution something that references your specific prefix.  Set the Installer Generation to match your specific version of SLES (12,15,etc).
+. Create an Autoinstallation Profile for each SLES distribution and service pack you wish to migrate TO - distinguishing only between a salt minion/traditional client FROM which you will migrate.  Thus you should only need one SLES12 SP4 - you can use the variable to distinguish between the CLM environments.  Edit the profile in a tool where you can use cut-and-paste for the channels in your profile.  Use variables for the profiles where possible. 
 
 Sample Variables:
 
