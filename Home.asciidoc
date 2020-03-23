@@ -27,6 +27,13 @@ Sample use in the profile:
 . Assign your Autoinstallation Profile in System Details>Provisioning for one system, or in the Provisioning tab in SSM for as many systems as you need.  If your system is able to use PXE, it will be completely automated from here.
 . If your system is not able to use PXE, you can create an ISO to install with cobbler commands on the SUSE Manager server
 View all the profiles with this:
+
+
+   registration_key=1-15sp1-demo-test
+   org=1
+   channel_prefix=15sp1-demo-test
+   distro_label=15sp1-demo-test
+
    cobbler profile list
      15sp1-demo-test:1:Demosite
 Then build the ISO file with this command:
