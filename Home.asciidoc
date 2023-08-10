@@ -10,6 +10,9 @@
 . Create an Autoinstallation Distribution in SUSE Manager for each base channel to which you will migrate.  You will create more Distributions than Profiles, though you can re-use the same Tree Path for the boot media.  In the Distribution, reference the specific Base Channel to match the base to which you might migrate - i.e, the base channel of your CLM project Environment Lifecycle.  Label the Distribution something that references your specific prefix.  Set the Installer Generation to match your specific version of SLES (12,15,etc).
 . Create an Autoinstallation Profile for each SLES distribution and service pack you wish to migrate TO - distinguishing only between a salt minion/traditional client FROM which you will migrate.  Thus you should only need one SLES12 SP4 - you can use the variable to distinguish between the CLM environments.  Edit the profile in a tool where you can use cut-and-paste for the channels in your profile.  Use variables for the profiles where possible. 
 
+Some tested profiles for in-place migrations are here:
+ https://github.com/dvosburg/in-place_migrations[ https://github.com/dvosburg/in-place_migrations]
+
 Sample Variables:
 
    registration_key=1-15sp1-demo-test
@@ -41,5 +44,4 @@ Then build the ISO file with this command:
 
    cobbler buildiso --iso=/tmp/15sp1-demo-test.iso --profiles=15sp1-demo-test:1:Demosite
 
-Some tested profiles for in-place migrations are here:
- https://github.com/dvosburg/in-place_migrations[ https://github.com/dvosburg/in-place_migrations]
+
