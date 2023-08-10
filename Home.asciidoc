@@ -15,13 +15,13 @@ Sample Variables:
    registration_key=1-15sp1-demo-test
    org=1
    channel_prefix=15sp1-demo-test
-   distro_label=15sp1-demo-test
+   distrotree=15sp1-demo-test
 
 Sample use in the profile:
 
      <listentry>
          <ask_on_error config:type="boolean">true</ask_on_error>
-         <media_url>https://$redhat_management_server/ks/dist/child/$channel_prefix-sle-module-web-scripting15-sp1-pool-x86_64/$distro_label</media_url>
+         <media_url>https://$redhat_management_server/ks/dist/child/$channel_prefix-sle-module-web-scripting15-sp1-pool-x86_64/$distrotree</media_url>
          <name>$channel_prefix SLE-Module-Web-Scripting15-SP1 Pool for x86_64 </name>
          <product>Web Scripting Module 15 SP1 x86_64 Pool</product>
     </listentry>`
