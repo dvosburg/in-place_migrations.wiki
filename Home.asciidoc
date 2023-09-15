@@ -30,8 +30,10 @@ Sample use in the profile:
     </listentry>`
  
 ### Perform the migration
-. Assign your Autoinstallation Profile in System Details>Provisioning for one system, or in the Provisioning tab in SSM for as many systems as you need.  If your system is able to use PXE, it will be completely automated from here.
-. If your system is not able to use PXE, you can create an ISO to install with cobbler commands using the SUSE Manager server CLI.  Copy the ISO file output to the machine you wish to migrate and boot from it.
+. Assign your Autoinstallation Profile in System Details>Provisioning for one system, or in the Provisioning tab in SSM for as many systems as you need.
+For migrations, there is no special requirement for PXE - the kernel and initrd are copied to the system and reinstallation is set to occur via grub.
+
+. You can create an ISO to install (if needed) with cobbler commands using the SUSE Manager server CLI.  Copy the ISO file output to the machine you wish to migrate and boot from it.
 View all the profiles with this:
 
 
